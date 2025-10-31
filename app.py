@@ -62,3 +62,5 @@ def draw_and_predict(model):
 
 if __name__ == "__main__":
     draw_and_predict(model)
+
+date = 4
